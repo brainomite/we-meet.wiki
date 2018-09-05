@@ -1,0 +1,8 @@
+Welcome to the we-meet wiki!
+
+# WeMeet Design Documents
+
++ [MVP list](mvp-list)
++ [Schema](schema)
+
+
