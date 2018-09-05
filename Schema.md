@@ -24,7 +24,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on `name`
++ index on `name, unique: true`
 
 ## `interests`
 | column name      | data type | details                        |
@@ -33,6 +33,9 @@
 | `name`           | string    | not null, indexed, unique      |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+
++ index on `name, unique: true`
+
 
 ## `interests_categories`
 | column name          | data type | details                        |
@@ -73,3 +76,5 @@
 | `hometown`        | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ index on `hometown, unique: true`
