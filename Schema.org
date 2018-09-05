@@ -19,7 +19,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null, indexed              |
+| `name`               | string    | not null, indexed, unique      |
 | `img_url`            | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -30,7 +30,7 @@
 | column name      | data type | details                        |
 |:-----------------|:---------:|:-------------------------------|
 | `id`             | integer   | not null, primary key          |
-| `name`           | string    | not null, indexed              |
+| `name`           | string    | not null, indexed, unique      |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
@@ -65,3 +65,11 @@
 + index on `:user_id, unique: true`
 
 // We don't need a separate index for `interest_id` because the first index adds it for us.
+
+## `hometowns`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `hometown`        | string    | not null, indexed, unique      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
