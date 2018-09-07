@@ -4,5 +4,4 @@ Welcome to the we-meet wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-
-
++ [Sample State](sample-state)
