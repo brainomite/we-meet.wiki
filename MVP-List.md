@@ -22,16 +22,23 @@ WeMeet, a Meetup clone, is a social media application that allows users to publi
 + Only the group owner can edit existing groups
 
 ### 5. Events and RSVPs
++ Only signed in users
 + All users can view all events for all groups
 + Only group owners can add events for their groups
 + Only the group's members can RSVP to an event
 + An event may be saved as a draft before publishing
-+ Event ;list can be constrained by past and future Events
++ Event list can be constrained by past and future Events
 + Events lists can be further constrained by unpublished events for admins
 + Only the group admin can see unpublished events
 
 ### 6. Calendar (on group page)
++ Only signed in users
 + Everyone can see all future published events in a Calendar layout
 + Admins can use the calendar to initiate creating an event
 
 ### 7. Search by location and group info (name, description)
++ Only signed in users
++ Can be constrained by
+  + All groups
+  + User's groups
+  + RSVP'ed
