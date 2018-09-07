@@ -2,6 +2,11 @@
 
 WeMeet, a Meetup clone, is a social media application that allows users to publicly share and find groups and their events to participate in.
 
+### 0. Universal UI/UX feature
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
+
 ### 1. New account creation, login, and guest/demo login
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
@@ -12,21 +17,21 @@ WeMeet, a Meetup clone, is a social media application that allows users to publi
 ### 3. Hosting on Heroku
 
 ### 4. Groups and joining groups
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
++ Logged in users can create and join groups
++ All users can view a list of groups
++ Only the group owner can edit existing groups
 
 ### 5. Events and RSVPs
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
++ All users can view all events for all groups
++ Only group owners can add events for their groups
++ Only the group's members can RSVP to an event
++ An event may be saved as a draft before publishing
++ Event ;list can be constrained by past and future Events
++ Events lists can be further constrained by unpublished events for admins
++ Only the group admin can see unpublished events
 
 ### 6. Calendar (on group page)
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
++ Everyone can see all future published events in a Calendar layout
++ Admins can use the calendar to initiate creating an event
 
 ### 7. Search by location and group info (name, description)
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
