@@ -5,7 +5,7 @@ WeMeet, a Meetup clone, is a social media application that allows users to publi
 ### 1. New account creation, login, and guest/demo login
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
-+ Users can't use certain features without logging in
++ Users can't use certain features without logging in (Create Groups, RSVP)
 
 ### 2. A production README
 
