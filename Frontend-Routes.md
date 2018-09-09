@@ -29,9 +29,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/:groupId/events/calendar`
   + `EventHeader`
   + `CalendarHeader`
-+   `EventCalendar`
-  +   `EventCalendarItem`
-      + `EventCalendarEvent`
+    + `EventCalendar`
+      + `EventCalendarItem`
+        + `EventCalendarEvent`
 + `/:groupId/events/:eventId`
   + `Event`
     + `MemberList`
