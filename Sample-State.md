@@ -109,8 +109,10 @@
         title: "Lets re-watch episode 101!",
         description: "Lets re-watch episode 1 while eating chinese.\nAfterwards lets disect this thing!",
         maxAttendees: null,
-        startAt: "Sun Sep 16 2018 22:00:00 GMT-0400 (Eastern Daylight Time)", // Stored as a Date object
-        endAt: "Mon Sep 17 2018 01:00:00 GMT-0400 (Eastern Daylight Time)", // Stored as a Date object
+        // Stored as a Date object
+        startAt: "Sun Sep 16 2018 22:00:00 GMT-0400 (Eastern Daylight Time)",
+        // Stored as a Date object
+        endAt: "Mon Sep 17 2018 01:00:00 GMT-0400 (Eastern Daylight Time)",
       }
     },
     eventUsers: {
