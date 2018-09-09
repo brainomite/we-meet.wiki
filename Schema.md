@@ -131,7 +131,7 @@
 + `user_id` references `users`
 + `attendee_type_id` references `attendee_types`
 
-// We don't need a separate index for `group_id` because the first index adds it for us.
+// We don't need a separate index for `event_id` because the first index adds it for us.
 
 ## `attendee_types`
 | column name       | data type | details                        |
