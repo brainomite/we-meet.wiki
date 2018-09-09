@@ -122,25 +122,16 @@
 | `id`              | integer   | not null, primary key               |
 | `event_id`        | integer   | not null, indexed, foreign key      |
 | `user_id`         | integer   | not null, indexed, foreign key      |
-| `attendee_type_id`| integer   | not null, indexed, foreign key      |
+| `isHost`          | boolean   | not null, indexed                   |
+| `isAttending`     | boolean   | not null, indexed                   |
 | `created_at`      | datetime  | not null                            |
 | `updated_at`      | datetime  | not null                            |
 
 + index on `[:event_id, :user_id], unique: true`
 + index on `user_id`
-+ index on `attendee_type_id`
++ index on `isHost`
++ index on `isAttending`
 + `events_id` references `events`
 + `user_id` references `users`
-+ `attendee_type_id` references `attendee_types`
 
 // We don't need a separate index for `event_id` because the first index adds it for us.
-
-## `attendee_types`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `type`            | string    | not null, indexed, unique      |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `type, unique: true`
