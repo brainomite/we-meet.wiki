@@ -123,7 +123,6 @@
         isHost: true,
         attending: true
       },
-    eventUsers: {
       623: {
         id: 623,
         eventId: 87,
@@ -131,7 +130,6 @@
         isHost: true,
         attending: false // a host in absentia
       },
-    eventUsers: {
       304: {
         id: 304,
         eventId: 87,
