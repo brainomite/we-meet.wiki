@@ -74,11 +74,11 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `country`         | string    | not null, indexed, unique      |
+| `xountry_name`    | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `country, unique: true`
++ index on `xountry_name, unique: true`
 
 ## `venues`
 | column name       | data type | details                             |
@@ -86,14 +86,16 @@
 | `id`              | integer   | not null, primary key               |
 | `name`            | string    | not null, indexed,                  |
 | `address`         | text      | not null                            |
-| `address 2`       | text      |                                     |
-| `city`            | text      | not null                            |
-| `zip code`        | text      |                                     |
+| `address2`        | text      |                                     |
+| `city`            | text      | not null, indexed                   |
+| `zip_code`        | text      | indexed                             |
 | `country_id`      | integer   | not null, foreign key               |
 | `created_at`      | datetime  | not null                            |
 | `updated_at`      | datetime  | not null                            |
 
 + index on `name`
++ index on `zip_code`
++ index on `city`
 + `country_id` references `countries`
 
 ## `events`
