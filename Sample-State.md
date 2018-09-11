@@ -113,6 +113,8 @@
         startAt: "Sun Sep 16 2018 22:00:00 GMT-0400 (Eastern Daylight Time)",
         // Stored as a Date object
         endAt: "Mon Sep 17 2018 01:00:00 GMT-0400 (Eastern Daylight Time)",
+        attendeeIds: [2, 19],
+        hostIds: [2, 37]
       }
     },
     eventUsers: {
@@ -126,7 +128,7 @@
       623: {
         id: 623,
         eventId: 87,
-        userId: 2,
+        userId: 37,
         isHost: true,
         attending: false // a host in absentia
       },

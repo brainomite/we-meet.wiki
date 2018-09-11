@@ -34,4 +34,11 @@
 + `PATCH /api/events/:id` - edit a event
 + `DELETE /api/events/:id` - remove a event
 
+### `eventUsers`
++ `GET /api/eventUsers/:id` - returns a eventUser
++ `POST /api/eventUsers` - creates a eventUser
++ `PATCH /api/eventUsers/:id` - edit a eventUser
++ `DELETE /api/eventUsers/:id` - remove a eventUser
+
 Note: user does not include a `GET` route because  relevant user data will be sent via groupUsers and eventUsers routes
+Note: eventUsers does not include a `GET` route because  relevant user data will be sent via event routes
