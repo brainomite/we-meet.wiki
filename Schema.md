@@ -122,15 +122,15 @@
 | `id`              | integer   | not null, primary key               |
 | `event_id`        | integer   | not null, indexed, foreign key      |
 | `user_id`         | integer   | not null, indexed, foreign key      |
-| `isHost`          | boolean   | not null, indexed                   |
-| `isAttending`     | boolean   | not null, indexed                   |
+| `is_host`         | boolean   | not null, indexed                   |
+| `is_attending`    | boolean   | not null, indexed                   |
 | `created_at`      | datetime  | not null                            |
 | `updated_at`      | datetime  | not null                            |
 
 + index on `[:event_id, :user_id], unique: true`
 + index on `user_id`
-+ index on `isHost`
-+ index on `isAttending`
++ index on `is_host`
++ index on `is_attending`
 + `events_id` references `events`
 + `user_id` references `users`
 
