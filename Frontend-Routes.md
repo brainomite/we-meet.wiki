@@ -15,6 +15,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/register`
   + `SignUpForm`
++ `/welcome`
+  + `AvatarForm`
 + `/create`
   + `GroupCreateForm`
 + `/:groupId/`
