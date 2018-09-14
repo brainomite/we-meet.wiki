@@ -142,7 +142,8 @@
     }
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
+    user: ["Email is a required field"],
   },
   ui: {
     loading: true/false
