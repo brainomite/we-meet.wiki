@@ -146,8 +146,7 @@
     user: ["Email is a required field"],
   },
   ui: {
-    loading: true/false,
-    isUserNavMenuOpen: true/false,
+    modal: componentName/null,
   },
   session: { currentUserId: 19 }
 }
