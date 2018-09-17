@@ -146,7 +146,7 @@
     user: ["Email is a required field"],
   },
   ui: {
-    modal: componentName/null,
+    modal: "componentStringRepresentation"/null,
   },
   session: { currentUserId: 19 }
 }
