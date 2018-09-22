@@ -20,10 +20,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/create`
   + `GroupCreateForm`
 + `/:groupId/`
-  + `GroupSplash`
+  + `GroupShow`
     + `EventIndexItem`
       + `DateTag`
-    + `SplashEventItem`
+    + `GroupShowEventItem`
       + `DateTag`
 + `/:groupId/events`
   + `EventHeader`
